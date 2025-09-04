@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "login": "Iniciar Sesión",
+    "register": "Registrar Empresa",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "companyName": "Nombre de la Empresa",
+    "adminName": "Nombre del Administrador",
+    "adminEmail": "Correo del Administrador",
+    "adminPassword": "Contraseña del Administrador",
+    "signIn": "Inicia sesión en tu cuenta",
+    "registerCompany": "Registra tu empresa",
+    "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+    "signInHere": "Inicia sesión aquí",
+    "orRegister": "O",
+    "registerYourCompany": "registra tu empresa",
+    "signingIn": "Iniciando sesión...",
+    "creatingCompany": "Creando empresa...",
+    "companyRegistered": "¡Empresa Registrada!",
+    "successMessage": "Tu empresa ha sido registrada exitosamente. Redirigiendo al dashboard...",
+    "useDemoCredentials": "Usar Credenciales Demo"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "users": "Usuarios",
+    "logout": "Cerrar Sesión"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Resumen de las métricas de tu empresa",
+    "totalUsers": "Total de Usuarios",
+    "revenue": "Ingresos",
+    "activeProjects": "Proyectos Activos",
+    "growthRate": "Tasa de Crecimiento",
+    "recentActivity": "Actividad Reciente",
+    "monthlyGrowth": "Crecimiento mensual",
+    "thisMonth": "este mes",
+    "fromLastMonth": "del mes pasado",
+    "thisWeek": "esta semana",
+    "activities": {
+      "newAppointment": "Nueva cita",
+      "serviceCompleted": "Servicio completado",
+      "paymentReceived": "Pago recibido",
+      "newEmployee": "Nuevo empleado"
+    },
+    "services": {
+      "corteBarba": "Corte + Barba",
+      "corte": "Corte",
+      "apararBarba": "Recorte de Barba",
+      "apararBigode": "Recorte de Bigote"
+    }
+  },
+  "users": {
+    "title": "Usuarios",
+    "subtitle": "Gestiona usuarios de la empresa y permisos",
+    "addUser": "Agregar Usuario",
+    "editUser": "Editar Usuario",
+    "addNewUser": "Agregar Nuevo Usuario",
+    "name": "Nombre",
+    "email": "Correo",
+    "role": "Rol",
+    "actions": "Acciones",
+    "admin": "Admin",
+    "user": "Usuario",
+    "cancel": "Cancelar",
+    "create": "Crear",
+    "update": "Actualizar",
+    "deleteConfirm": "¿Estás seguro de que quieres eliminar este usuario?"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Agregar",
+    "search": "Buscar",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "errors": {
+    "loginFailed": "Error de inicio de sesión. Inténtalo de nuevo.",
+    "registrationFailed": "Error de registro. Inténtalo de nuevo.",
+    "passwordsDoNotMatch": "Las contraseñas no coinciden",
+    "failedToLoadData": "Error al cargar datos"
+  }
+}

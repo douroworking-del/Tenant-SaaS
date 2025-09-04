@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "login": "Anmelden",
+    "register": "Unternehmen Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort Bestätigen",
+    "companyName": "Firmenname",
+    "adminName": "Administrator Name",
+    "adminEmail": "Administrator E-Mail",
+    "adminPassword": "Administrator Passwort",
+    "signIn": "Bei Ihrem Konto anmelden",
+    "registerCompany": "Registrieren Sie Ihr Unternehmen",
+    "alreadyHaveAccount": "Haben Sie bereits ein Konto?",
+    "signInHere": "Hier anmelden",
+    "orRegister": "Oder",
+    "registerYourCompany": "registrieren Sie Ihr Unternehmen",
+    "signingIn": "Anmeldung...",
+    "creatingCompany": "Unternehmen erstellen...",
+    "companyRegistered": "Unternehmen Registriert!",
+    "successMessage": "Ihr Unternehmen wurde erfolgreich registriert. Weiterleitung zum Dashboard...",
+    "useDemoCredentials": "Demo-Anmeldedaten Verwenden"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "users": "Benutzer",
+    "logout": "Abmelden"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Überblick über Ihre Unternehmenskennzahlen",
+    "totalUsers": "Gesamte Benutzer",
+    "revenue": "Umsatz",
+    "activeProjects": "Aktive Projekte",
+    "growthRate": "Wachstumsrate",
+    "recentActivity": "Kürzliche Aktivität",
+    "monthlyGrowth": "Monatliches Wachstum",
+    "thisMonth": "diesen Monat",
+    "fromLastMonth": "vom letzten Monat",
+    "thisWeek": "diese Woche",
+    "activities": {
+      "newAppointment": "Neuer Termin",
+      "serviceCompleted": "Service abgeschlossen",
+      "paymentReceived": "Zahlung erhalten",
+      "newEmployee": "Neuer Mitarbeiter"
+    },
+    "services": {
+      "corteBarba": "Schnitt + Bart",
+      "corte": "Haarschnitt",
+      "apararBarba": "Bart Trimmen",
+      "apararBigode": "Schnurrbart Trimmen"
+    }
+  },
+  "users": {
+    "title": "Benutzer",
+    "subtitle": "Unternehmensbenutzer und Berechtigungen verwalten",
+    "addUser": "Benutzer Hinzufügen",
+    "editUser": "Benutzer Bearbeiten",
+    "addNewUser": "Neuen Benutzer Hinzufügen",
+    "name": "Name",
+    "email": "E-Mail",
+    "role": "Rolle",
+    "actions": "Aktionen",
+    "admin": "Admin",
+    "user": "Benutzer",
+    "cancel": "Abbrechen",
+    "create": "Erstellen",
+    "update": "Aktualisieren",
+    "deleteConfirm": "Sind Sie sicher, dass Sie diesen Benutzer löschen möchten?"
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "add": "Hinzufügen",
+    "search": "Suchen",
+    "selectLanguage": "Sprache auswählen"
+  },
+  "errors": {
+    "loginFailed": "Anmeldung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "registrationFailed": "Registrierung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "passwordsDoNotMatch": "Passwörter stimmen nicht überein",
+    "failedToLoadData": "Fehler beim Laden der Daten"
+  }
+}

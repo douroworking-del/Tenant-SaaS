@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "login": "Entrar",
+    "register": "Cadastrar Empresa",
+    "email": "E-mail",
+    "password": "Senha",
+    "confirmPassword": "Confirmar Senha",
+    "companyName": "Nome da Empresa",
+    "adminName": "Nome do Administrador",
+    "adminEmail": "E-mail do Administrador",
+    "adminPassword": "Senha do Administrador",
+    "signIn": "Entrar na sua conta",
+    "registerCompany": "Cadastre sua empresa",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "signInHere": "Entre aqui",
+    "orRegister": "Ou",
+    "registerYourCompany": "cadastre sua empresa",
+    "signingIn": "Entrando...",
+    "creatingCompany": "Criando empresa...",
+    "companyRegistered": "Empresa Cadastrada!",
+    "successMessage": "Sua empresa foi cadastrada com sucesso. Redirecionando para o dashboard...",
+    "useDemoCredentials": "Usar Credenciais Demo"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "users": "Usuários",
+    "logout": "Sair"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Visão geral das métricas da sua empresa",
+    "totalUsers": "Total de Usuários",
+    "revenue": "Receita",
+    "activeProjects": "Projetos Ativos",
+    "growthRate": "Taxa de Crescimento",
+    "recentActivity": "Atividade Recente",
+    "monthlyGrowth": "Crescimento mensal",
+    "thisMonth": "este mês",
+    "fromLastMonth": "do mês passado",
+    "thisWeek": "esta semana",
+    "activities": {
+      "newAppointment": "Novo agendamento",
+      "serviceCompleted": "Serviço concluído",
+      "paymentReceived": "Pagamento recebido",
+      "newEmployee": "Novo funcionário"
+    },
+    "services": {
+      "corteBarba": "Corte + Barba",
+      "corte": "Corte",
+      "apararBarba": "Aparar Barba",
+      "apararBigode": "Aparar Bigode"
+    }
+  },
+  "users": {
+    "title": "Usuários",
+    "subtitle": "Gerencie usuários da empresa e permissões",
+    "addUser": "Adicionar Usuário",
+    "editUser": "Editar Usuário",
+    "addNewUser": "Adicionar Novo Usuário",
+    "name": "Nome",
+    "email": "E-mail",
+    "role": "Função",
+    "actions": "Ações",
+    "admin": "Admin",
+    "user": "Usuário",
+    "cancel": "Cancelar",
+    "create": "Criar",
+    "update": "Atualizar",
+    "deleteConfirm": "Tem certeza que deseja excluir este usuário?"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "search": "Pesquisar",
+    "selectLanguage": "Selecionar idioma"
+  },
+  "errors": {
+    "loginFailed": "Falha no login. Tente novamente.",
+    "registrationFailed": "Falha no cadastro. Tente novamente.",
+    "passwordsDoNotMatch": "As senhas não coincidem",
+    "failedToLoadData": "Falha ao carregar dados"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "login": "Connexion",
+    "register": "Enregistrer l'Entreprise",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le Mot de passe",
+    "companyName": "Nom de l'Entreprise",
+    "adminName": "Nom de l'Administrateur",
+    "adminEmail": "E-mail de l'Administrateur",
+    "adminPassword": "Mot de passe de l'Administrateur",
+    "signIn": "Connectez-vous à votre compte",
+    "registerCompany": "Enregistrez votre entreprise",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?",
+    "signInHere": "Connectez-vous ici",
+    "orRegister": "Ou",
+    "registerYourCompany": "enregistrez votre entreprise",
+    "signingIn": "Connexion...",
+    "creatingCompany": "Création de l'entreprise...",
+    "companyRegistered": "Entreprise Enregistrée !",
+    "successMessage": "Votre entreprise a été enregistrée avec succès. Redirection vers le tableau de bord...",
+    "useDemoCredentials": "Utiliser les Identifiants Démo"
+  },
+  "navigation": {
+    "dashboard": "Tableau de bord",
+    "users": "Utilisateurs",
+    "logout": "Déconnexion"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Aperçu des métriques de votre entreprise",
+    "totalUsers": "Total des Utilisateurs",
+    "revenue": "Revenus",
+    "activeProjects": "Projets Actifs",
+    "growthRate": "Taux de Croissance",
+    "recentActivity": "Activité Récente",
+    "monthlyGrowth": "Croissance mensuelle",
+    "thisMonth": "ce mois",
+    "fromLastMonth": "du mois dernier",
+    "thisWeek": "cette semaine",
+    "activities": {
+      "newAppointment": "Nouveau rendez-vous",
+      "serviceCompleted": "Service terminé",
+      "paymentReceived": "Paiement reçu",
+      "newEmployee": "Nouvel employé"
+    },
+    "services": {
+      "corteBarba": "Coupe + Barbe",
+      "corte": "Coupe",
+      "apararBarba": "Taille de Barbe",
+      "apararBigode": "Taille de Moustache"
+    }
+  },
+  "users": {
+    "title": "Utilisateurs",
+    "subtitle": "Gérer les utilisateurs de l'entreprise et les permissions",
+    "addUser": "Ajouter un Utilisateur",
+    "editUser": "Modifier l'Utilisateur",
+    "addNewUser": "Ajouter un Nouvel Utilisateur",
+    "name": "Nom",
+    "email": "E-mail",
+    "role": "Rôle",
+    "actions": "Actions",
+    "admin": "Admin",
+    "user": "Utilisateur",
+    "cancel": "Annuler",
+    "create": "Créer",
+    "update": "Mettre à jour",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cet utilisateur ?"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "search": "Rechercher",
+    "selectLanguage": "Sélectionner la langue"
+  },
+  "errors": {
+    "loginFailed": "Échec de la connexion. Veuillez réessayer.",
+    "registrationFailed": "Échec de l'enregistrement. Veuillez réessayer.",
+    "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",
+    "failedToLoadData": "Échec du chargement des données"
+  }
+}

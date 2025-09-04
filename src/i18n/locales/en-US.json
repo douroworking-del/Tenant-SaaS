@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register Company",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "companyName": "Company Name",
+    "adminName": "Admin Name",
+    "adminEmail": "Admin Email",
+    "adminPassword": "Admin Password",
+    "signIn": "Sign in to your account",
+    "registerCompany": "Register your company",
+    "alreadyHaveAccount": "Already have an account?",
+    "signInHere": "Sign in here",
+    "orRegister": "Or",
+    "registerYourCompany": "register your company",
+    "signingIn": "Signing in...",
+    "creatingCompany": "Creating company...",
+    "companyRegistered": "Company Registered!",
+    "successMessage": "Your company has been successfully registered. Redirecting to dashboard...",
+    "useDemoCredentials": "Use Demo Credentials"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your company metrics",
+    "totalUsers": "Total Users",
+    "revenue": "Revenue",
+    "activeProjects": "Active Projects",
+    "growthRate": "Growth Rate",
+    "recentActivity": "Recent Activity",
+    "monthlyGrowth": "Monthly growth",
+    "thisMonth": "this month",
+    "fromLastMonth": "from last month",
+    "thisWeek": "this week",
+    "activities": {
+      "newAppointment": "New appointment",
+      "serviceCompleted": "Service completed",
+      "paymentReceived": "Payment received",
+      "newEmployee": "New employee"
+    },
+    "services": {
+      "corteBarba": "Cut + Beard",
+      "corte": "Haircut",
+      "apararBarba": "Beard Trim",
+      "apararBigode": "Mustache Trim"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Manage company users and permissions",
+    "addUser": "Add User",
+    "editUser": "Edit User",
+    "addNewUser": "Add New User",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "actions": "Actions",
+    "admin": "Admin",
+    "user": "User",
+    "cancel": "Cancel",
+    "create": "Create",
+    "update": "Update",
+    "deleteConfirm": "Are you sure you want to delete this user?"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "selectLanguage": "Select language"
+  },
+  "errors": {
+    "loginFailed": "Login failed. Please try again.",
+    "registrationFailed": "Registration failed. Please try again.",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "failedToLoadData": "Failed to load data"
+  }
+}
